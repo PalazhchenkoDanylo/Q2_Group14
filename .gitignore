@@ -1,0 +1,23 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Secrets (never commit)
+firmware/include/secrets.h
+dashboard/.env
+.env
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+venv/
+
+# Data and logs
+*.db
+*.sqlite
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
