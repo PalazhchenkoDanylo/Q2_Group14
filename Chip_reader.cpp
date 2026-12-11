@@ -47,3 +47,5 @@ void loop() {
   rfid.PCD_StopCrypto1();
   delay(2000);
 }
+
+// i might change something in the future for the API
